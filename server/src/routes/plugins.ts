@@ -173,6 +173,14 @@ const BUNDLED_PLUGIN_EXAMPLES: AvailablePluginExample[] = [
     localPath: "packages/plugins/examples/plugin-orchestration-smoke-example",
     tag: "example",
   },
+  {
+    packageName: "@paperclipai/plugin-pheropath",
+    pluginKey: "paperclip.pheropath",
+    displayName: "PheroPath — Stigmergic Coordination",
+    description: "Ant Colony Optimization engine: agents deposit pheromone signals (TODO/DANGER/SAFE) on issues. Signals decay exponentially and guide emergent task routing without a central orchestrator.",
+    localPath: "packages/plugins/paperclip-plugin-pheropath",
+    tag: "example",
+  },
 ];
 
 function listBundledPluginExamples(): AvailablePluginExample[] {
